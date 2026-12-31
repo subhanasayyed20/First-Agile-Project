@@ -6,7 +6,7 @@ This project is developed as part of an Agile practical assignment to understand
 - Mehek shaikh
 - subhana sayyed
 - ilaf shaikh
-  ##Tools Used
+  ## Tools Used
   -GitHub
   -Agile Board
   -Markdown
